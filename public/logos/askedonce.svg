@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ao-grad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A4E"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <!-- Chamfered octagonal O frame with subtle question-spark cutout -->
+  <path
+    d="M19 6H45L58 19V45L45 58H19L6 45V19L19 6Z"
+    fill="url(#ao-grad)"
+  />
+  <!-- Inner negative-space octagon -->
+  <path
+    d="M22.5 14H41.5L50 22.5V41.5L41.5 50H22.5L14 41.5V22.5L22.5 14Z"
+    fill="#FFFFFF"
+  />
+  <!-- Geometric inner A monogram -->
+  <path
+    d="M24.5 21H39.5L44 25.5V44H36.5V36.5H27.5V44H20V25.5L24.5 21ZM27.5 27.5V30.5H36.5V27.5H27.5Z"
+    fill="url(#ao-grad)"
+  />
+  <!-- Subtle search/answer spark dot -->
+  <circle cx="51" cy="51" r="4.5" fill="#18181B"/>
+  <circle cx="51" cy="51" r="2.2" fill="#FFFFFF"/>
+</svg>
